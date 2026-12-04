@@ -7,6 +7,27 @@
   <meta name="description" content="Stephen Jolley’s portfolio of client coordination, live A/V, game development, and music and video production. Based in Brighton, Michigan.">
   <link rel="canonical" href="https://stephenjolleydigital.github.io/">
   <link rel="stylesheet" href="styles.css?v=5">
+  <style>
+    .home-intro { padding-block: clamp(2.375rem, 6vw, 4.875rem) clamp(1.875rem, 5vw, 3.5rem); }
+    .home-intro h1 { margin-top: 0; font-size: clamp(3rem, 8vw, 7rem); }
+    .home-intro .headline { margin-top: .8rem; font-size: clamp(1.22rem, 3vw, 2.03rem); }
+    .home-intro .intro-copy { margin: 1rem 0 1.3rem; font-size: clamp(1rem, 1.6vw, 1.14rem); }
+    .home-intro .actions { margin-top: 0; }
+    .featured-heading { padding-block: 1.125rem .9375rem; border-top: 1px solid var(--line); font-size: 1rem; line-height: 1.55; font-weight: 600; }
+    .featured-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.125rem; margin-bottom: clamp(2.75rem, 6vw, 5.5rem); }
+    .featured-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: .4375rem; background: #fffdf8; text-decoration: none; }
+    .featured-card:hover h3 { text-decoration: underline; }
+    .featured-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #29261f; }
+    .featured-card .game-art { image-rendering: pixelated; }
+    .featured-card .album-cover { object-position: center 46%; }
+    .featured-card-copy { padding: 1rem 1.0625rem 1.125rem; }
+    .featured-card h3 { font: 600 clamp(1.25rem, 2.2vw, 1.65rem)/1.08 var(--serif); letter-spacing: -.035em; }
+    .featured-card p { margin-top: .4375rem; color: var(--muted); font-size: 1rem; }
+    @media (max-width: 40.625rem) {
+      .featured-grid { grid-template-columns: 1fr; }
+      .featured-card img { aspect-ratio: 2 / 1; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -21,16 +42,41 @@
   </header>
 
   <main id="main">
-    <section class="intro wrap" aria-labelledby="name">
-      <p class="eyebrow">Brighton, Michigan</p>
+    <section class="intro home-intro wrap" aria-labelledby="name">
       <h1 id="name">Stephen Jolley</h1>
-      <p class="headline">Support, operations <span>&amp; digital media</span></p>
-      <p class="intro-copy">I’ve helped customers solve device and account issues, coordinated events from booking through event day, and built projects in games, music, and video. I’m open to roles in customer and technical support, operations, live A/V, and digital production.</p>
-      <a class="button" href="#work">View selected work</a>
+      <p class="headline">Technical Support, Operations <span>&amp; Digital Media</span></p>
+      <p class="intro-copy">I help people solve technical problems, keep projects organized, and make things for the web, audio, and games.</p>
+      <div class="actions">
+        <a class="button" href="#work">View My Work</a>
+        <a class="button outline" href="#contact">Contact Me</a>
+      </div>
     </section>
 
     <section id="work" class="wrap work" aria-labelledby="work-title">
-      <h2 id="work-title" class="eyebrow section-label">Selected work</h2>
+      <h2 id="work-title" class="featured-heading">Selected work</h2>
+      <div class="featured-grid">
+        <a class="featured-card" href="michigan-sounds-good/">
+          <img src="assets/michigan-sounds-good.webp" width="1600" height="1067" alt="">
+          <div class="featured-card-copy">
+            <h3>Michigan Sounds Good</h3>
+            <p>My former DJ business, from website and bookings to live sound and lighting.</p>
+          </div>
+        </a>
+        <a class="featured-card" href="#game">
+          <img class="game-art" src="assets/super-fat-kid.png" width="960" height="540" alt="">
+          <div class="featured-card-copy">
+            <h3>Super Fat Kid</h3>
+            <p>An original pixel-art platformer. Explore the gameplay, artwork, and development.</p>
+          </div>
+        </a>
+        <a class="featured-card" href="#music">
+          <img class="album-cover" src="assets/the-good.webp" alt="">
+          <div class="featured-card-copy">
+            <h3>Audio &amp; Music</h3>
+            <p>Original music, production, mixing, and music videos.</p>
+          </div>
+        </a>
+      </div>
       <article class="project">
         <div class="project-copy">
           <p class="eyebrow">Owner &amp; DJ</p>
@@ -51,7 +97,7 @@
           </div>
         </div>
         <figure class="project-image dj-image">
-          <img src="assets/michigan-sounds-good.webp" width="1600" height="1067" alt="Stephen wearing headphones with one hand on a turntable, with a laptop and mixer in orange stage light" fetchpriority="high">
+          <img src="assets/michigan-sounds-good.webp" width="1600" height="1067" alt="Stephen wearing headphones with one hand on a turntable, with a laptop and mixer in orange stage light" loading="lazy">
         </figure>
       </article>
 
