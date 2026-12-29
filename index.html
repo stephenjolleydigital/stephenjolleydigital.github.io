@@ -19,6 +19,13 @@
   <link rel="stylesheet" href="styles.css?v=5">
   <style>
     .home-intro { padding-block: clamp(2.375rem, 6vw, 4.875rem) clamp(1.875rem, 5vw, 3.5rem); }
+    .home-intro { display: grid; grid-template-columns: minmax(0, 1fr) clamp(11rem, 23vw, 18rem); align-items: center; gap: clamp(1.5rem, 4vw, 3.5rem); }
+    .home-intro-copy { min-width: 0; }
+    .profile-portrait { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: .4375rem; border: 1px solid var(--line); }
+    @media (max-width: 48rem) {
+      .home-intro { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+      .profile-portrait { width: min(12rem, 100%); }
+    }
     .home-intro h1 { margin-top: 0; font-size: clamp(3rem, 8vw, 7rem); }
     .home-intro .headline { margin-top: .8rem; font-size: clamp(1.22rem, 3vw, 2.03rem); }
     .home-intro .intro-copy { margin: 1rem 0 1.3rem; font-size: clamp(1rem, 1.6vw, 1.14rem); }
@@ -54,6 +61,7 @@
 
   <main id="main">
     <section class="intro home-intro wrap" aria-labelledby="name">
+      <div class="home-intro-copy">
       <h1 id="name">Stephen Jolley</h1>
       <p class="headline">Technical Support, Operations <span>&amp; Digital Media</span></p>
       <p class="intro-copy">I’ve helped customers troubleshoot devices and accounts, coordinated live events, and built projects in games, music, and video.</p>
@@ -62,6 +70,8 @@
         <a class="button outline" href="#contact">Contact Me</a>
         <a class="text-link support-link" href="office/">Support &amp; operations examples</a>
       </div>
+      </div>
+      <img class="profile-portrait" src="assets/stephen-jolley-portrait.webp" width="640" height="640" alt="Portrait of Stephen Jolley">
     </section>
 
     <section id="work" class="wrap work" aria-labelledby="work-title">
